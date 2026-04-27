@@ -5,7 +5,7 @@
 int main()
 {
 
-	printf("Hello LWL Team Latest!\n");
+	printf("Hello LWL branch!\n");
 	
 	return 0;
 }
